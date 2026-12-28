@@ -6,7 +6,9 @@ Replaces the in-game earbuds in GTA VI with AirPods Pro for Jason and Lucia.
 
 [**Download v1.0.0**](https://github.com/VERSACHIinc/AirPods-Pro/raw/main/AirPods-Pro-v1.0.0.zip)
 
-<img src="images/preview.jpg" width="820" alt="3D render of the AirPods Pro model">
+<img src="images/cover.jpg" width="820" alt="Before and after: the original earbuds and AirPods Pro on Jason">
+
+<img src="images/lucia.jpg" width="406" alt="Lucia wearing AirPods Pro on the beach"> <img src="images/jason.jpg" width="406" alt="Jason wearing AirPods Pro on the beach">
 
 </div>
 
